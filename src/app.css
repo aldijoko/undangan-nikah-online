@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600;700&family=Great+Vibes&display=swap');
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+:root {
+	--primary-color: #d4af8c;
+	--secondary-color: #8b7355;
+	--accent-color: #f5e6d3;
+	--text-dark: #2c2c2c;
+	--text-light: #666;
+	--white: #ffffff;
+	--bg-light: #fafafa;
+	--border-color: #e0e0e0;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	font-family: 'Cormorant Garamond', serif;
+	color: var(--text-dark);
+	line-height: 1.6;
+	background-color: var(--white);
+	overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+	font-family: 'Playfair Display', serif;
+	font-weight: 600;
+}
+
+button {
+	font-family: 'Cormorant Garamond', serif;
+	cursor: pointer;
+	transition: all 0.3s ease;
+}
+
+input, textarea, select {
+	font-family: 'Cormorant Garamond', serif;
+}
+
