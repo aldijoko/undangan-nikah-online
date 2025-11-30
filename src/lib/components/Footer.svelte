@@ -3,13 +3,13 @@
 		<p class="footer-text">
 			It is a pleasure and honor for us, if you are willing to attend and give us your blessing.
 		</p>
-		<h3 class="footer-names">Irvando & Nathalia</h3>
-		<p class="footer-design">Designed By tibradigital.id</p>
+		<h3 class="footer-names">Alpen & Dhimaskun</h3>
+		<p class="footer-design">Designed By Wadidawh</p>
 		<div class="footer-social">
 			<a href="#" class="social-link">Instagram</a>
 			<a href="#" class="social-link">Whatsapp</a>
 		</div>
-		<p class="footer-copyright">© 2024 Tibra Digital. All rights reserved.</p>
+		<p class="footer-copyright">© 2024 Wadidawh Digital. All rights reserved.</p>
 	</div>
 </section>
 

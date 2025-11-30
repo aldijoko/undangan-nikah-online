@@ -34,7 +34,7 @@
 	function addToCalendar() {
 		const startDate = '20250126T150000';
 		const endDate = '20250126T170000';
-		const title = encodeURIComponent('Irvando & Nathalia Wedding');
+		const title = encodeURIComponent('Alpen & Dhimaskun Wedding');
 		const details = encodeURIComponent('Wedding Ceremony');
 		const location = encodeURIComponent('Gereja St. Petrus Purwosari, Surakarta');
 		const calendarUrl = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${title}&dates=${startDate}/${endDate}&details=${details}&location=${location}`;

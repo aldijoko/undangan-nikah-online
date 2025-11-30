@@ -13,9 +13,9 @@
 		<div class="hero-text">
 			<h1 class="main-title">The Wedding Of</h1>
 			<div class="couple-names">
-				<h2 class="name">Irvando</h2>
+				<h2 class="name">Alpen</h2>
 				<span class="ampersand">&</span>
-				<h2 class="name">Nathalia</h2>
+				<h2 class="name">Dhimas kun</h2>
 			</div>
 			<p class="greeting">Dear,</p>
 			<p class="guest-name">{guestName}</p>
@@ -28,9 +28,9 @@
 				<div class="card-frame">
 					<div class="card-content">
 						<h3>The Wedding Of</h3>
-						<h4>Irvando</h4>
+						<h4>Alpen</h4>
 						<span class="card-ampersand">and</span>
-						<h4>Nathalia</h4>
+						<h4>Dhimaskun</h4>
 						<p class="card-date">26 . 01 . 25</p>
 					</div>
 				</div>
